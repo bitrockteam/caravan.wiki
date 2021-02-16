@@ -4,6 +4,7 @@
 
 ```shell
 mkdir ~/caravan
+cd ~/caravan
 git clone git@github.com:bitrockteam/caravan-baking.git
 git clone git@github.com:bitrockteam/caravan-infra-azure.git
 git clone git@github.com:bitrockteam/caravan-platform.git
