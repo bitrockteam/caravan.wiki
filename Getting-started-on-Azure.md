@@ -48,7 +48,7 @@ cd ~/caravan/caravan-infra-azure
 ./project-setup.sh SUBSCRIPTION_ID PARENT_RESOURCE_GROUP LOCATION PREFIX
 ```
 
-This will create `azure.tfvars` and `backend.tf` in the current directory. You can further edit `azure.tvars` with the needed changes.
+This will create `azure.tfvars` and `backend.tf` in the current directory. You can further edit `azure.tvars` with the needed changes. For example, you might be interested in setting `use_le_staging=true` for Let's Encrypt staging endpoint.
 
 ```shell
 terraform init -reconfigure -upgrade
