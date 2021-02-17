@@ -21,13 +21,13 @@ Please refer to [Google Cloud documentation](https://cloud.google.com/sdk/docs/i
 ```shell
 cd ~/caravan/caravan-baking/terraform
 
-cat <<EOF aws.tfvars
+cat <<EOF gcp.tfvars
 build_on_google             = true
-build_image_name            = "hashicorp-centos-image"
+build_image_name            = "caravan-centos-image"
 google_project_id           = "YOUR-PROJECT-ID"
 google_account_file         = "YOUR-JSON-KEY"
-google_network_name         = "hashicorp-gcp-vpc"
-google_subnetwork_name      = "hashicorp-gcp-subnet"
+google_network_name         = "caravan-gcp-vpc"
+google_subnetwork_name      = "caravan-gcp-subnet"
 EOF
 
 terraform apply -var-file gcp.tfvars
