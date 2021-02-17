@@ -23,7 +23,7 @@ The configured account must have Contributor level access to an Azure Subscripti
 ```shell
 cd ~/caravan/caravan-baking/terraform
 
-cat <<EOF azure.tfvars
+cat <<EOF > azure.tfvars
 build_on_azure              = true
 build_image_name            = "caravan-centos-image"
 azure_subscription_id       = "YOUR-SUBSCRIPTION-ID"
