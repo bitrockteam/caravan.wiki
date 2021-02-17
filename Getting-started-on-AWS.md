@@ -23,7 +23,7 @@ cd ~/caravan/caravan-baking/terraform
 
 cat <<EOF aws.tfvars
 build_on_aws      = true
-build_image_name  = "hashicorp-centos-image"
+build_image_name  = "caravan-centos-image"
 aws_access_key    = "YOUR-ACCESS-KEY"
 aws_secret_key    = "YOUR-SECRET-KEY"
 aws_region        = "eu-central-1"
