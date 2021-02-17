@@ -21,7 +21,7 @@ Please refer to [AWS User Guide](https://docs.aws.amazon.com/cli/latest/userguid
 ```shell
 cd ~/caravan/caravan-baking/terraform
 
-cat <<EOF aws.tfvars
+cat <<EOF > aws.tfvars
 build_on_aws      = true
 build_image_name  = "caravan-centos-image"
 aws_access_key    = "YOUR-ACCESS-KEY"
