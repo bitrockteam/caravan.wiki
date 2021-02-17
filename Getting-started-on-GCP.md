@@ -21,7 +21,7 @@ Please refer to [Google Cloud documentation](https://cloud.google.com/sdk/docs/i
 ```shell
 cd ~/caravan/caravan-baking/terraform
 
-cat <<EOF gcp.tfvars
+cat <<EOF > gcp.tfvars
 build_on_google             = true
 build_image_name            = "caravan-centos-image"
 google_project_id           = "YOUR-PROJECT-ID"
