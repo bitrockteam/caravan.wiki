@@ -25,7 +25,7 @@ cd ~/caravan/caravan-baking/terraform
 
 cat <<EOF azure.tfvars
 build_on_azure              = true
-build_image_name            = "hashicorp-centos-image"
+build_image_name            = "caravan-centos-image"
 azure_subscription_id       = "YOUR-SUBSCRIPTION-ID"
 azure_target_resource_group = "YOUR-RESOURCE-GROUP"
 azure_client_id             = "YOUR-AZURE-CLIENT-ID"
