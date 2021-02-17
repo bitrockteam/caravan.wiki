@@ -30,6 +30,7 @@ aws_region        = "eu-central-1"
 aws_instance_type = "t3.small"
 EOF
 
+terraform init
 terraform apply -var-file aws.tfvars
 ```
 
