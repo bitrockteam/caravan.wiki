@@ -51,6 +51,8 @@ The script will provision resources needed for Terraform run:
 
 This will also create `aws.tfvars` and `backend.tf` in the current directory. You can further edit `aws.tvars` with the needed changes. For example, you might be interested in setting `use_le_staging=true` for Let's Encrypt staging endpoint.
 
+You need to have an already existing route53 zone to use and configure it with `external_domain` var in `aws.tvars`.
+
 ```shell
 terraform init -reconfigure -upgrade
 terraform apply -var-file aws.tfvars
@@ -60,12 +62,14 @@ terraform apply -var-file aws.tfvars
 
 ```shell
 cd ~/caravan/caravan-platform
-mv PREFIX-backend.tf.bak backend.tf # replace with your prefix
+export PREFIX=your-prefix # replace with your prefix
+export EXTERNAL_DOMAIN=my-real-domain.io # replace with your external_domain
+mv $PREFIX-aws-backend.tf.bak backend.tf 
 terraform init -upgrade -reconfigure
-export VAULT_ADDR=https://vault.PREFIX.EXTERNAL_DOMAIN # replace with your configs
-export VAULT_TOKEN=$(cat ~/caravan/caravan-infra-aws/.PREFIX-root_token)
+export VAULT_ADDR=https://vault.$PREFIX.$EXTERNAL_DOMAIN
+export VAULT_TOKEN="$(cat "../caravan-infra-aws/.$PREFIX-root_token")"
 export NOMAD_TOKEN=$(vault read -tls-skip-verify -format=json nomad/creds/token-manager | jq -r .data.secret_id)
-terraform apply -var-file PREFIX-aws.tfvars # replace with your prefix
+terraform apply -var-file $PREFIX-aws.tfvars
 ```
 
 ## Deploy platform applications
