@@ -1,5 +1,13 @@
 ## Prerequisites
 
+### Caveat
+
+Due to the complexity of Azure Resource Manager and Azure Active Directory roles, you need to be:
+- Owner of a Subscription
+- at least Application Administrator in AD
+
+Furthermore, if you would like to try CSI Volumes, you might need to perform some operations as Global administrator. These steps are executed via CLI or Azure Portal, so you can ask you Azure Administrator to perform them.
+
 ### Clone repos
 
 ```shell
@@ -55,6 +63,8 @@ This will create `azure.tfvars` and `backend.tf` in the current directory. You c
 terraform init -reconfigure -upgrade
 terraform apply -var-file azure.tfvars
 ```
+
+If you would like to try CSI, see the content of `zzz_vault_ad_app` Terraform output.
 
 ## Configure the platform
 
