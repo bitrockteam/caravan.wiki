@@ -53,6 +53,16 @@ This will also create `aws.tfvars` and `backend.tf` in the current directory. Yo
 
 You need to have an already existing route53 zone to use and configure it with `external_domain` var in `aws.tvars`.
 
+The two helper scripts `run.sh` and `destroy.sh` can be used to fully automate the provisioning and destroy of the entire stack, providing a one-click experience.
+
+To start the provisioning run:
+
+```shell
+./run.sh
+```
+
+or
+
 ```shell
 terraform init -reconfigure -upgrade
 terraform apply -var-file aws.tfvars
@@ -88,7 +98,9 @@ cd ~/caravan/caravan-workload
 
 ## Teardown
 
-Destroy resources in all projects via `terraform destroy -var-file aws.tfvars`
+Destroy resources in all projects via `terraform destroy -var-file aws.tfvars`.
+
+Alternatively you can use `destroy.sh` to automate the entire process.
 
 Delete the resources created via `project-setup.sh` script
 
