@@ -59,6 +59,15 @@ cd ~/caravan/caravan-infra-azure
 
 This will create `azure.tfvars` and `backend.tf` in the current directory. You can further edit `azure.tvars` with the needed changes. For example, you might be interested in setting `use_le_staging=true` for Let's Encrypt staging endpoint.
 
+The two helper scripts `run.sh` and `destroy.sh` can be used to fully automate the provisioning and destroy of the entire stack, providing a one-click experience.
+
+To start the provisioning run:
+
+```shell
+./run.sh
+```
+or
+
 ```shell
 terraform init -reconfigure -upgrade
 terraform apply -var-file azure.tfvars
@@ -95,6 +104,8 @@ cd ~/caravan/caravan-workload
 ## Teardown
 
 Destroy resources in all projects via `terraform destroy -var-file azure.tfvars`
+
+Alternatively you can use `destroy.sh` to automate the entire process.
 
 Delete the created resource group and service principal
 
