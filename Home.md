@@ -1,1 +1,1 @@
-Welcome to the caravan wiki!
+Welcome to Caravan wiki!
