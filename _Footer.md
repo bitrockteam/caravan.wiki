@@ -1,0 +1,1 @@
+![Caravan Logo](https://github.com/bitrockteam/caravan/blob/main/logo-name-white-rect-horiz.png)
