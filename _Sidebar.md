@@ -1,3 +1,5 @@
+- [Home](https://github.com/bitrockteam/caravan/wiki)
+
 ### Quickstart
 - [AWS](https://github.com/bitrockteam/caravan/wiki/Getting-started-on-AWS)
 - [GCP](https://github.com/bitrockteam/caravan/wiki/Getting-started-on-GCP)
