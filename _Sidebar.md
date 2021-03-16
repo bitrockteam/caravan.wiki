@@ -1,5 +1,4 @@
 [Home](https://github.com/bitrockteam/caravan/wiki)
-[Known Issues](https://github.com/bitrockteam/caravan/wiki/Known-Issues)
 
 ### Quickstart
 - [AWS](https://github.com/bitrockteam/caravan/wiki/Getting-started-on-AWS)
@@ -9,3 +8,6 @@
 
 ### Workloads
 - [Deploying apps](https://github.com/bitrockteam/caravan/wiki/Deploying-applications)
+
+### More
+- [Known Issues](https://github.com/bitrockteam/caravan/wiki/Known-Issues)
