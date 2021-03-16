@@ -11,3 +11,4 @@
 
 ### More
 - [Known Issues](https://github.com/bitrockteam/caravan/wiki/Known-Issues)
+- [Changelog](https://github.com/bitrockteam/caravan/wiki/Changelog)
