@@ -36,18 +36,10 @@ Once you have built the image with Enterprise binaries, the next steps are:
 image_name_regex = "caravan-centos-image-ent-*"
 ```
 
-2. Provide license files in Bootstrap module in `bootstrap.tf`, like in the following example:
+2. Provide license files via the dedicated input variables:
 
 ```hcl
-module "caravan_bootstrap" {
-  source                         = "git::ssh://git@github.com/bitrockteam/caravan-bootstrap?ref=main"
-  
-  // ...
-
-  consul_license = file("${path.module}/consul.hclic")
-  vault_license  = file("${path.module}/vault.hclic")
-  nomad_license  = file("${path.module}/nomad.hclic")
-}
-
-Note: it's not possible to use Enterprise binaries without a valid license
+consul_license_file = "path/to/consul.hclic"
+vault_license_file  = "path/to/vault.hclic"
+nomad_license_file  = "path/to/nomad.hclic"
 ```
