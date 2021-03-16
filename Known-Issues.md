@@ -50,6 +50,20 @@ Take note of the provider failing to register, in our case "Microsoft.AVS". With
 az provider register -n Microsoft.AVS --wait
 ```
 
+### Error destroying infrastructure layer
+
+When running `terraform destroy` in `caravan-infra-azure` it might be possible that the operation fails due to parallelism at the provider level. For example:
+
+```
+Error: Error waiting for removal of Application Gateway Backend Address Pool Association for NIC "ripa8-monitoring" (Resource Group "ripa8-rg"): Code="OperationNotAllowed" Message="Operation 'startTenantUpdate' is not allowed on VM 'ripa8-monitoring' since the VM is marked for deletion. You can only retry the Delete operation (or wait for an ongoing one to complete)." Details=[]
+
+Error: removing Network Security Group Association from Subnet "ripa8-subnet" (Virtual Network "ripa8-vnet" / Resource Group "ripa8-rg"): network.SubnetsClient#CreateOrUpdate: Failure sending request: StatusCode=0 -- Original Error: Code="ReferencedResourceNotProvisioned" Message="Cannot proceed with operation because resource /subscriptions/xxxx/resourceGroups/ripa8-rg/providers/Microsoft.Network/networkInterfaces/ripa8-monitoring/ipConfigurations/internal used by resource /subscriptions/xxx/resourceGroups/ripa8-rg/providers/Microsoft.Network/virtualNetworks/ripa8-vnet/subnets/ripa8-subnet is not in Succeeded state. Resource is in Failed state and the last operation that updated/is updating the resource is PutNicOperation." Details=[]
+```
+
+#### Solution
+
+You might need to rerun `terraform destroy` a couple times
+
 ## Enterprise
 
 ### Cannot write to readonly storage
