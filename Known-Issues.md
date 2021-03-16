@@ -35,3 +35,19 @@ Take note of the provider failing to register, in our case "Microsoft.AVS". With
 ```
 az provider register -n Microsoft.AVS --wait
 ```
+
+## Enterprise
+
+### Cannot write to readonly storage
+
+```
+Error: error reading from Vault: Error making API request.
+
+URL: GET https://vault.ripa8.caravan-azure.bitrock.it/v1/sys/internal/ui/mounts/secret/consul/bootstrap_token
+Code: 400. Errors:
+
+* error performing token check: failed to persist lease entry: cannot write to readonly storage
+```
+
+Solution: this is a random error, retrying the failing command should result in a success
+
