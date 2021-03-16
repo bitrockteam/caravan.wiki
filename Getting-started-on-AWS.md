@@ -9,7 +9,6 @@ git clone git@github.com:bitrockteam/caravan-baking.git
 git clone git@github.com:bitrockteam/caravan-infra-aws.git
 git clone git@github.com:bitrockteam/caravan-platform.git
 git clone git@github.com:bitrockteam/caravan-application-support.git
-git clone git@github.com:bitrockteam/caravan-workload.git
 ```
 
 ### Install and configure AWS CLI
