@@ -88,13 +88,6 @@ cd ~/caravan/caravan-application-support
 # repeat as per caravan-platform
 ```
 
-## Deploy sample workloads
-
-```shell
-cd ~/caravan/caravan-workload
-# repeat as per caravan-platform
-```
-
 ## Teardown
 
 Destroy resources in all projects via `terraform destroy -var-file aws.tfvars`.
