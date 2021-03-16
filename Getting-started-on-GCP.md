@@ -9,7 +9,6 @@ git clone git@github.com:bitrockteam/caravan-baking.git
 git clone git@github.com:bitrockteam/caravan-infra-gcp.git
 git clone git@github.com:bitrockteam/caravan-platform.git
 git clone git@github.com:bitrockteam/caravan-application-support.git
-git clone git@github.com:bitrockteam/caravan-workload.git
 ```
 
 ### Install and configure Google Cloud CLI
@@ -85,13 +84,6 @@ terraform apply -var-file PREFIX-gcp.tfvars # replace with your prefix
 
 ```shell
 cd ~/caravan/caravan-application-support
-# repeat as per caravan-platform
-```
-
-## Deploy sample workloads
-
-```shell
-cd ~/caravan/caravan-workload
 # repeat as per caravan-platform
 ```
 
