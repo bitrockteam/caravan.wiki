@@ -17,7 +17,6 @@ git clone git@github.com:bitrockteam/caravan-baking.git
 git clone git@github.com:bitrockteam/caravan-infra-azure.git
 git clone git@github.com:bitrockteam/caravan-platform.git
 git clone git@github.com:bitrockteam/caravan-application-support.git
-git clone git@github.com:bitrockteam/caravan-workload.git
 ```
 
 ### Install and configure Azure CLI
@@ -91,13 +90,6 @@ terraform apply -var-file PREFIX-azure.tfvars # replace with your prefix
 
 ```shell
 cd ~/caravan/caravan-application-support
-# repeat as per caravan-platform
-```
-
-## Deploy sample workloads
-
-```shell
-cd ~/caravan/caravan-workload
 # repeat as per caravan-platform
 ```
 
