@@ -10,7 +10,9 @@ When destroying the Application Support layer
 Error: Failed to delete 'global' config entry: &errors.errorString{s:"Unexpected response code: 500 (rpc error making call: service \"default/jaeger-query\" has protocol \"tcp\", which does not match defined listener protocol \"http\")"}
 ```
 
-Workaround: https://github.com/bitrockteam/caravan-application-support/issues/33
+#### Solution
+
+https://github.com/bitrockteam/caravan-application-support/issues/33
 
 ## Azure
 
