@@ -1,6 +1,4 @@
-# Known Issues
-
-In the following page we list the known issues and possible workarounds
+In this page we list the known issues and possible workarounds
 
 ## Azure
 
