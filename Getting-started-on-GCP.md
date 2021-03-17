@@ -41,9 +41,10 @@ terraform apply -var-file gcp.tfvars
 # PROJECT_ID the id for the project to create
 # PROJECT_NAME its friendly name
 # REGION the region to use
+# DOMAIN the dns zone domain name to use for endpoints
 
 cd ~/caravan/caravan-infra-gcp
-./project-setup.sh BILLING_ACCOUNT_ID ORG_ID PARENT_PROJECT_ID PROJECT_ID PROJECT_NAME REGION
+./project-setup.sh BILLING_ACCOUNT_ID ORG_ID PARENT_PROJECT_ID PROJECT_ID PROJECT_NAME REGION DOMAIN
 ```
 
 The script will provision resources needed for Terraform run:
